@@ -1,0 +1,8 @@
+streamlit
+Pillow
+exifread
+phonenumbers
+geopy
+openai
+pytest
+python-dotenv
